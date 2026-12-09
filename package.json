@@ -15,22 +15,22 @@
     "qa": "npm run format:check && npm run type-check && npm run lint"
   },
   "dependencies": {
-    "@vercel/analytics": "1.6.1",
-    "@vercel/speed-insights": "^2.0.0",
+    "@vercel/analytics": "2.0.1",
+    "@vercel/speed-insights": "^2.1.0",
     "next": "16.4.6",
     "react": "^19",
     "react-dom": "^19"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.2.0",
-    "@types/node": "^24",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "eslint": "^9.39.1",
+    "eslint": "^10.15.0",
     "eslint-config-next": "16.4.6",
     "postcss": "^8.5",
-    "prettier": "^3.6.2",
-    "tailwindcss": "^4.2.0",
+    "prettier": "^3.10.1",
+    "tailwindcss": "^4.3.5",
     "typescript": "5.7.3"
   },
   "allowScripts": {
