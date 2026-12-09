@@ -32,7 +32,7 @@ export const SOCIAL_LINKS = {
   youtube: 'https://www.youtube.com/@find.harshitt13',
   resume: 'https://github.com/harshitt13/resume/blob/main/Harshit%20Kushwaha%20Resume.pdf',
   email: 'find.harshitt13@gmail.com',
-  allPRs: 'https://github.com/search?q=is%3Apr+author%3Aharshitt13+is%3Amerged&type=pullrequests',
+  allPRs: 'https://github.com/search?q=author%3Aharshitt13&type=pullrequests',
   allRepositories: 'https://github.com/harshitt13?tab=repositories',
 }
 

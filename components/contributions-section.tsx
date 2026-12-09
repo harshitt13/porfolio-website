@@ -39,7 +39,7 @@ export function ContributionsSection() {
             target="_blank"
             rel="noopener noreferrer"
             className="text-term-dim hover:text-term-accent transition-colors text-xs focus:outline-none focus:ring-2 focus:ring-term-accent rounded px-1"
-            aria-label="View all merged pull requests on GitHub"
+            aria-label="View all pull requests on GitHub"
           >
             ...more
           </a>
