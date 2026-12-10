@@ -290,12 +290,12 @@ export const CONTRIBUTIONS: Contribution[] = [
 
 export const CAREER: CareerEntry[] = [
   {
-    id: 'approver',
-    role: 'Approver',
+    id: 'triager-approver',
+    role: 'Triager & Approver',
     org: 'OpenTelemetry - CNCF',
     scope: 'OSS Contributor',
     message:
-      'Collaborate with project maintainers to steer the development of critical observability components, ensuring stability and performance at scale',
+      'Currently serving as a Triager for OpenTelemetry Collector Contrib, one of the most active repositories in the CNCF ecosystem, and an Approver & Channel Manager for the Dart & Flutter SIG. Reproduce and label issues, review pull requests, and collaborate with engineers from Red Hat, Splunk, Datadog, Elastic, Google, and others.',
     start: '2026-04',
     end: null,
   },
