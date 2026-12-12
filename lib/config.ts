@@ -17,7 +17,7 @@ export const SITE_CONFIG = {
   name: 'Harshit Kushwaha',
   title: 'Software Engineer & OSS Contributor',
   siteUrl: 'https://harshitt13.in',
-  tagline: 'My favorite framework is understanding how things work.',
+  tagline: 'I work on OpenTelemetry, mostly tracing, metrics, and SDK behavior.',
   description:
     'Harshit Kushwaha, software engineer and open-source contributor. Explore my OpenTelemetry, Dart SDK, and Jaeger contributions, software projects, and experience.',
 }
@@ -97,7 +97,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'nyxchat',
     name: 'NyxChat',
-    description: 'P2P decentralized serverless encrypted messaging application',
+    description: 'An encrypted peer-to-peer chat app built in Dart.',
     tech: ['Dart', 'Serverless', 'Decentralized', 'Encrypted'],
     repoLink: 'https://github.com/harshitt13/NyxChat',
     statusLabel: 'Active',
@@ -106,7 +106,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'krtrimahastah',
     name: 'Krtrimahastah',
-    description: 'Open-Source, affordable and intelligent prosthetic hand for amputees',
+    description: 'An open-source prosthetic hand prototype built around an ESP32.',
     tech: ['ESP32', 'SinricPro', 'Multimodal', 'Robotics', 'IoT'],
     repoLink: 'https://github.com/harshitt13/Krtrimahastah',
     statusLabel: 'Demonstration',
@@ -115,7 +115,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'meowscript',
     name: 'Meowscript',
-    description: 'Cat theme based purrest programming language',
+    description: 'A cat-themed programming language.',
     tech: ['React', 'JavaScript', 'Node.js'],
     repoLink: 'https://github.com/harshitt13/meowscripts',
     statusLabel: 'Live',
@@ -125,7 +125,7 @@ export const PROJECTS: Project[] = [
     id: 'stock-prediction',
     name: 'Stock-Market-Prediction-Model',
     description:
-      'Quantitative forecasting engine. Features a PyTorch Time-Series Transformer, Bayesian architecture optimization, and dynamic Volatility-Aware (VIX) Meta-Learning',
+      'A stock forecasting project comparing tree-based models and neural networks, including a time-series Transformer.',
     tech: ['Python', 'XGBoost', 'Random Forest', 'LSTM (PyTorch)', 'Time-Series Transformer'],
     repoLink: 'https://github.com/harshitt13/Stock-Market-Prediction-Model',
     statusLabel: 'Github',
@@ -295,7 +295,7 @@ export const CAREER: CareerEntry[] = [
     org: 'OpenTelemetry - CNCF',
     scope: 'OSS Contributor',
     message:
-      'Currently serving as a Triager for OpenTelemetry Collector Contrib, one of the most active repositories in the CNCF ecosystem, and an Approver & Channel Manager for the Dart & Flutter SIG. Reproduce and label issues, review pull requests, and collaborate with engineers from Red Hat, Splunk, Datadog, Elastic, Google, and others.',
+      'I reproduce and label issues in OpenTelemetry Collector Contrib. In the Dart & Flutter SIG, I review pull requests and help manage the community channel.',
     start: '2026-04',
     end: null,
   },
@@ -305,7 +305,7 @@ export const CAREER: CareerEntry[] = [
     org: 'Cloud Native Computing Foundation (CNCF)',
     scope: 'OSS Contributor',
     message:
-      'Active open-source engineer and code reviewer contributing to high-impact distributed systems, observability tooling, and data orchestration platforms across multiple organizations',
+      'I contributed code and reviewed pull requests across open-source observability and data orchestration projects.',
     start: '2026-02',
     end: '2026-05',
   },
@@ -314,8 +314,7 @@ export const CAREER: CareerEntry[] = [
     role: 'Core Member',
     org: 'Software Development Club, VIT Bhopal',
     scope: 'ML',
-    message:
-      'Collaborated with technical team to organize workshops and events, mentored peers in machine learning fundamentals',
+    message: 'I helped run workshops and mentored students in machine learning fundamentals.',
     start: '2024-12',
     end: '2025-08',
   },
@@ -324,8 +323,7 @@ export const CAREER: CareerEntry[] = [
     role: 'Intern',
     org: 'CarCID',
     scope: 'Web Dev',
-    message:
-      'Collaborated on creating webpages for CarCID, improving SEO and user experience with modern web standards',
+    message: 'I helped build pages for CarCID and worked on SEO and usability.',
     start: '2025-04',
     end: '2025-06',
   },
@@ -334,8 +332,7 @@ export const CAREER: CareerEntry[] = [
     role: 'Freelance',
     org: 'Outlier',
     scope: 'AI Trainer',
-    message:
-      'Collaborated on projects to train AI models, improving their performance and accuracy through iterative feedback loops',
+    message: 'I gave feedback on model responses for AI training projects.',
     start: '2024-11',
     end: '2024-12',
   },
