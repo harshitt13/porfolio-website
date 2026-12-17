@@ -17,6 +17,7 @@ const navItems: NavItem[] = [
   { id: 'contact', label: './contact' },
   { id: 'links', label: './links', href: SOCIAL_LINKS.linktree },
   { id: 'resume', label: './resume', href: SOCIAL_LINKS.resume },
+  { id: 'sponsorme', label: './sponsorme', href: SOCIAL_LINKS.sponsorMe },
 ]
 
 const pillClass =

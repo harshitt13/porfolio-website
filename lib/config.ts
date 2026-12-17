@@ -34,6 +34,7 @@ export const SOCIAL_LINKS = {
   email: 'find.harshitt13@gmail.com',
   allPRs: 'https://github.com/search?q=author%3Aharshitt13&type=pullrequests',
   allRepositories: 'https://github.com/harshitt13?tab=repositories',
+  sponsorMe: 'https://github.com/sponsors/harshitt13',
 }
 
 /**
